@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-04T20:23:00+09:00",
-  "updatedDate": "2026-12-04",
-  "updatedTime": "20:23",
+  "updatedAt": "2026-12-05T13:00:00+09:00",
+  "updatedDate": "2026-12-05",
+  "updatedTime": "13:00",
   "edition": 2026,
   "counts": {
     "nextUp": 0,
@@ -405,7 +405,7 @@
       {
         "rank": 17,
         "name": "ANDERS KJÆREVIK",
-        "club": "Vj/Saysky",
+        "club": "",
         "country": "no",
         "points": 565,
         "raceCount": 6
@@ -413,7 +413,7 @@
       {
         "rank": 18,
         "name": "TAIGA YAMAGUCHI",
-        "club": " ",
+        "club": "",
         "country": "jp",
         "points": 532,
         "raceCount": 5
