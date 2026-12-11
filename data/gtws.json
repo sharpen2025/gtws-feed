@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-10T19:58:00+09:00",
-  "updatedDate": "2026-12-10",
-  "updatedTime": "19:58",
+  "updatedAt": "2026-12-11T20:53:00+09:00",
+  "updatedDate": "2026-12-11",
+  "updatedTime": "20:53",
   "edition": 2026,
   "counts": {
     "nextUp": 0,
@@ -413,7 +413,7 @@
       {
         "rank": 18,
         "name": "TAIGA YAMAGUCHI",
-        "club": "",
+        "club": " ",
         "country": "jp",
         "points": 532,
         "raceCount": 5
@@ -493,7 +493,7 @@
       {
         "rank": 28,
         "name": "NATHAN PEARCE",
-        "club": " ",
+        "club": "",
         "country": "au",
         "points": 149,
         "raceCount": 2
