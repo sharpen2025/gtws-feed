@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-14T19:22:00+09:00",
-  "updatedDate": "2026-12-14",
-  "updatedTime": "19:22",
+  "updatedAt": "2026-12-16T01:20:00+09:00",
+  "updatedDate": "2026-12-16",
+  "updatedTime": "01:20",
   "edition": 2026,
   "counts": {
     "nextUp": 0,
@@ -220,7 +220,7 @@
       "dateISO": "2026-08-22"
     },
     {
-      "date": "20/09/2026",
+      "date": "21/09/2026",
       "country": "",
       "series": "World Series",
       "name": "MYOKO TRAIL",
@@ -230,7 +230,7 @@
       "capacity": "400",
       "url": "https://goldentrailseries.com/race/myoko-trail/",
       "image": "https://goldentrailseries.com/wp-content/uploads/2026/05/2022_myoko_072-768x513.webp",
-      "dateISO": "2026-09-20"
+      "dateISO": "2026-09-21"
     },
     {
       "date": "27/09/2026",
