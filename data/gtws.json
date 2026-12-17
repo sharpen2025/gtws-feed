@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-16T19:01:00+09:00",
-  "updatedDate": "2026-12-16",
-  "updatedTime": "19:01",
+  "updatedAt": "2026-12-17T11:56:00+09:00",
+  "updatedDate": "2026-12-17",
+  "updatedTime": "11:56",
   "edition": 2026,
   "counts": {
     "nextUp": 0,
@@ -86,7 +86,7 @@
       "elevation": "2,745 m",
       "capacity": "500",
       "url": "https://goldentrailseries.com/race/zegama-aizkorri/",
-      "image": "https://goldentrailseries.com/wp-content/uploads/2026/05/@Rising.Story-@JustinGalant_Zegama_25-05-25-169-768x512.webp",
+      "image": "https://goldentrailseries.com/wp-content/uploads/2026/05/image-15-768x512.webp",
       "dateISO": "2026-05-17"
     },
     {
@@ -112,7 +112,7 @@
       "elevation": "1,775 m",
       "capacity": "500",
       "url": "https://goldentrailseries.com/race/ledro-sky-trentino/",
-      "image": "https://goldentrailseries.com/wp-content/uploads/2026/05/@rising.story_@antho.dx_Ledro_Sky_12-10-2025-09371-2-768x512.webp",
+      "image": "https://goldentrailseries.com/wp-content/uploads/2026/12/@koastalforest-7401360-768x512.webp",
       "dateISO": "2026-05-24"
     },
     {
@@ -138,7 +138,7 @@
       "elevation": "1.397 m",
       "capacity": "500",
       "url": "https://goldentrailseries.com/race/quebec-mega-trail/",
-      "image": "https://goldentrailseries.com/wp-content/uploads/2026/05/QMT-2023-Credit-QMT-768x432.webp",
+      "image": "https://goldentrailseries.com/wp-content/uploads/2026/12/image-4-768x576.webp",
       "dateISO": "2026-07-05"
     },
     {
@@ -177,7 +177,7 @@
       "elevation": "1,618 m",
       "capacity": "",
       "url": "https://goldentrailseries.com/race/salomon-pitz-alpine-glacier-trail/",
-      "image": "https://goldentrailseries.com/wp-content/uploads/2026/05/@rising.story_@justingalant_PitzAlpineGlacier_02-08-25-196-768x512.webp",
+      "image": "https://goldentrailseries.com/wp-content/uploads/2026/12/@koastalforest-7402667-768x512.webp",
       "dateISO": "2026-08-01"
     },
     {
@@ -190,7 +190,7 @@
       "elevation": "2,133 m",
       "capacity": "6,300",
       "url": "https://goldentrailseries.com/race/sierre-zinal/",
-      "image": "https://goldentrailseries.com/wp-content/uploads/2026/05/@rising.story_@justingalant_SierreZinal_09-08-25-62-768x512.webp",
+      "image": "https://goldentrailseries.com/wp-content/uploads/2026/12/@koastalforest-01323-768x512.webp",
       "dateISO": "2026-08-08"
     },
     {
@@ -229,7 +229,7 @@
       "elevation": "2,020 m",
       "capacity": "400",
       "url": "https://goldentrailseries.com/race/myoko-trail/",
-      "image": "https://goldentrailseries.com/wp-content/uploads/2026/05/2022_myoko_072-768x513.webp",
+      "image": "https://goldentrailseries.com/wp-content/uploads/2026/12/@gregggoire-7400981-768x512.webp",
       "dateISO": "2026-09-21"
     },
     {
@@ -242,7 +242,7 @@
       "elevation": "1,667 m",
       "capacity": "3,000",
       "url": "https://goldentrailseries.com/race/jinshanling-great-wall-trail-race/",
-      "image": "https://goldentrailseries.com/wp-content/uploads/2026/05/web-@rising.story-@mathisdecroux_GreatWallChina_04-26-00172-768x512.webp",
+      "image": "https://goldentrailseries.com/wp-content/uploads/2026/05/@koastal-7403608-768x512.webp",
       "dateISO": "2026-09-27"
     },
     {
@@ -268,7 +268,7 @@
       "elevation": "2,408 m",
       "capacity": "5,000",
       "url": "https://goldentrailseries.com/race/muju-trail/",
-      "image": "https://goldentrailseries.com/wp-content/uploads/2026/05/WEB-Deogyusan-Landscape-1-768x512.webp",
+      "image": "https://goldentrailseries.com/wp-content/uploads/2026/12/@KOASTALFOREST-03727-768x512.webp",
       "dateISO": "2026-10-24"
     }
   ],
@@ -413,7 +413,7 @@
       {
         "rank": 18,
         "name": "TAIGA YAMAGUCHI",
-        "club": "",
+        "club": " ",
         "country": "jp",
         "points": 532,
         "raceCount": 5
@@ -461,7 +461,7 @@
       {
         "rank": 24,
         "name": "LUIS JAVIER GONZÁLEZ",
-        "club": "Media (El País)",
+        "club": " ",
         "country": "es",
         "points": 331,
         "raceCount": 4
@@ -477,7 +477,7 @@
       {
         "rank": 26,
         "name": "ROMAIN CHARMEY",
-        "club": "KINOMAP",
+        "club": "Kinomap",
         "country": "fr",
         "points": 210,
         "raceCount": 2
