@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-17T11:56:00+09:00",
-  "updatedDate": "2026-12-17",
-  "updatedTime": "11:56",
+  "updatedAt": "2026-12-18T10:52:00+09:00",
+  "updatedDate": "2026-12-18",
+  "updatedTime": "10:52",
   "edition": 2026,
   "counts": {
     "nextUp": 0,
@@ -262,7 +262,7 @@
       "date": "24/10/2026",
       "country": "",
       "series": "World Series",
-      "name": "MUJU TRAIL GRAND FINALE",
+      "name": "MUJU TRAIL",
       "tagline": "Stitched by strides",
       "distance": "27,8 km",
       "elevation": "2,408 m",
@@ -357,7 +357,7 @@
       {
         "rank": 11,
         "name": "BRAYAN RODRÍGUEZ",
-        "club": "",
+        "club": " ",
         "country": "mx",
         "points": 729,
         "raceCount": 5
