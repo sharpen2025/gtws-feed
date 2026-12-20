@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-19T10:48:00+09:00",
-  "updatedDate": "2026-12-19",
-  "updatedTime": "10:48",
+  "updatedAt": "2026-12-20T10:34:00+09:00",
+  "updatedDate": "2026-12-20",
+  "updatedTime": "10:34",
   "edition": 2026,
   "counts": {
     "nextUp": 0,
@@ -357,7 +357,7 @@
       {
         "rank": 11,
         "name": "BRAYAN RODRÍGUEZ",
-        "club": " ",
+        "club": "",
         "country": "mx",
         "points": 729,
         "raceCount": 5
@@ -413,7 +413,7 @@
       {
         "rank": 18,
         "name": "TAIGA YAMAGUCHI",
-        "club": " ",
+        "club": "",
         "country": "jp",
         "points": 532,
         "raceCount": 5
@@ -429,7 +429,7 @@
       {
         "rank": 20,
         "name": "ANDREA ROSTAN",
-        "club": " ",
+        "club": "La Sportiva",
         "country": "it",
         "points": 419,
         "raceCount": 3
