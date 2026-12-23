@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-22T12:38:00+09:00",
-  "updatedDate": "2026-12-22",
-  "updatedTime": "12:38",
+  "updatedAt": "2026-12-23T12:00:00+09:00",
+  "updatedDate": "2026-12-23",
+  "updatedTime": "12:00",
   "edition": 2026,
   "counts": {
     "nextUp": 0,
@@ -429,7 +429,7 @@
       {
         "rank": 20,
         "name": "ANDREA ROSTAN",
-        "club": " ",
+        "club": "La Sportiva",
         "country": "it",
         "points": 419,
         "raceCount": 3
@@ -460,8 +460,8 @@
       },
       {
         "rank": 24,
-        "name": "LUIS JAVIER GONZALEZ",
-        "club": "",
+        "name": "LUIS JAVIER GONZÁLEZ",
+        "club": " ",
         "country": "es",
         "points": 331,
         "raceCount": 4
@@ -477,7 +477,7 @@
       {
         "rank": 26,
         "name": "ROMAIN CHARMEY",
-        "club": "KINOMAP",
+        "club": "Kinomap",
         "country": "fr",
         "points": 210,
         "raceCount": 2
