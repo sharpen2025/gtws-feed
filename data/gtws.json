@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-29T13:31:00+09:00",
-  "updatedDate": "2026-12-29",
-  "updatedTime": "13:31",
+  "updatedAt": "2026-12-30T12:10:00+09:00",
+  "updatedDate": "2026-12-30",
+  "updatedTime": "12:10",
   "edition": 2026,
   "counts": {
     "nextUp": 0,
@@ -477,7 +477,7 @@
       {
         "rank": 26,
         "name": "ROMAIN CHARMEY",
-        "club": "KINOMAP",
+        "club": "Kinomap",
         "country": "fr",
         "points": 210,
         "raceCount": 2
